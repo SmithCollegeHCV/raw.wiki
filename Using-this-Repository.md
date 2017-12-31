@@ -1,3 +1,5 @@
+Written by Emma Stephenson (@estphenson) Fall 2017.
+
 This repository is a forked version of the raw data visualization repository (found here: https://github.com/densitydesign/raw/). The aim of this repository is to allow you to download the d3 code that builds raw graphs, so that you can manipulate it or add it to your own websites as needed.
 
 NOTE: this repository is experimental and currently only functions for the following charts in raw:
